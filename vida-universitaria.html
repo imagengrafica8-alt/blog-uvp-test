@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Historias, herramientas y experiencias para acompañarte en tu vida universitaria UVP.">
+  <title>Vida universitaria | Revista UVP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vida-universitaria.css">
+  <link rel="stylesheet" href="header.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar"><div class="header-inner"><span>Universidad del Valle de Puebla</span><nav><a href="#podcasts">Podcast UVP</a><a href="#newsletter">Boletín</a><a href="https://uvp.mx">Ir a uvp.mx</a></nav></div></div>
+    <div class="brand-row"><button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation"><img src="assets/menu.svg" alt="" width="24" height="24"></button><a class="brand" href="index.html"><img src="assets/uvp-logo.png" alt="Universidad del Valle de Puebla"><span><b>REVISTA</b><small>HISTORIAS QUE INSPIRAN</small></span></a><button class="home-search-btn" type="button" aria-expanded="false" aria-controls="home-search"><img src="assets/search.svg" alt="" width="20" height="20"><span>Buscar</span></button></div>
+    <form class="home-search-form" id="home-search" hidden><label for="home-search-query">Buscar en Revista UVP</label><div><input id="home-search-query" type="search" placeholder="¿Qué estás buscando?"><button type="submit">Buscar</button></div></form>
+    <div class="nav-row"><nav class="header-inner" id="primary-navigation" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="vida-universitaria.html">Vida universitaria</a>
+      <div class="nav-item"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="submenu-academia">Academia <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15.0006L7.75732 10.758L9.17154 9.34375L12 12.1722L14.8284 9.34375L16.2426 10.758L12 15.0006Z"></path></svg></span></button><div class="submenu" id="submenu-academia"><a href="#actualidad">Escolar</a></div></div>
+      <a href="#actualidad">Cultura y comunidad</a>
+      <a href="#actualidad">Investigación</a>
+      <div class="nav-item"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="submenu-vinculacion">Vinculación <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15.0006L7.75732 10.758L9.17154 9.34375L12 12.1722L14.8284 9.34375L16.2426 10.758L12 15.0006Z"></path></svg></span></button><div class="submenu" id="submenu-vinculacion"><a href="#actualidad">Alianzas y convenios</a></div></div>
+      <div class="nav-item"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="submenu-orgullo">Orgullo UVP <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15.0006L7.75732 10.758L9.17154 9.34375L12 12.1722L14.8284 9.34375L16.2426 10.758L12 15.0006Z"></path></svg></span></button><div class="submenu" id="submenu-orgullo"><a href="#actualidad">Acreditaciones y certificaciones</a><a href="#actualidad">Egresados</a></div></div>
+      <a href="#voces">Voces invitadas</a>
+      <div class="nav-actions"><a class="pill" href="#podcasts"><span class="podcast-lottie" aria-hidden="true"><img src="assets/podcast-mark.svg" alt=""></span> Podcasts y videos</a><a class="campus" href="#"><img src="assets/campus.svg" alt="" width="16" height="16"> Planteles y modalidades</a></div>
+    </nav></div>
+  </header>
+
+  <main>
+    <section class="vu-intro">
+      <div class="vu-container vu-intro-inner">
+        <div class="vu-intro-title"><span class="vu-kicker">Revista UVP / Explora</span><h1>Vida<br>Universitaria</h1></div>
+        <div class="vu-intro-copy"><span class="vu-chapter">01</span><p>Historias, herramientas y experiencias para acompañarte dentro y fuera del aula. Este es el espacio donde la vida en comunidad toma la palabra.</p><a class="vu-link purple-link" href="#historias">Explorar historias <img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+      </div>
+    </section>
+
+    <section class="vu-feature-section">
+      <div class="vu-container vu-feature">
+        <div class="vu-feature-image"><img src="assets/vida-feature.png" alt="Estudiantes conversando alrededor de una mesa en el campus"><span>Historias del campus</span></div>
+        <article class="vu-feature-copy">
+          <div class="vu-feature-meta"><span>Historia destacada</span><span>7 min de lectura</span></div>
+          <h2>La universidad también sucede entre clases</h2>
+          <p>En los pasillos, clubes y proyectos compartidos nacen vínculos que cambian la manera de aprender. Cinco estudiantes cuentan cómo encontraron su propia comunidad en UVP.</p>
+          <a class="vu-link yellow-link" href="#historias">Leer historia <img src="assets/arrow.svg" alt="" width="20" height="20"></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="vu-stories vu-container" id="historias">
+      <div class="vu-section-head">
+        <div><span class="vu-kicker">Historias para ti</span><h2>Vive, aprende, conecta</h2></div>
+        <button class="vu-filter-advanced" type="button" id="vu-advanced" aria-label="Filtros avanzados" aria-expanded="false" aria-controls="vu-advanced-panel"><img src="assets/Filtros-avanzados.svg" alt="" width="20" height="20"><span>Filtros avanzados</span></button>
+      </div>
+      <div class="vu-advanced-panel" id="vu-advanced-panel" hidden>
+        <label>Mes<select id="vu-month"><option value="">Todos los meses</option><option value="06">Junio</option></select></label>
+        <label>Año<select id="vu-year"><option value="">Todos los años</option><option value="2025">2025</option></select></label>
+        <label>Etiqueta<select id="vu-tag"><option value="">Todas las etiquetas</option><option>Bienestar</option><option>Experiencias</option><option>Servicios</option><option>Consejos</option><option>Comunidad</option><option>Tehuacán</option><option>Tlaxcala</option></select></label>
+        <button type="button" id="vu-apply">Aplicar filtros</button>
+      </div>
+      <div class="vu-tags" role="group" aria-label="Filtrar historias por etiqueta"><button class="selected" data-tag="">Todos</button><button data-tag="Bienestar">Bienestar</button><button data-tag="Experiencias">Experiencias</button><button data-tag="Servicios">Servicios</button><button data-tag="Consejos">Consejos</button><button data-tag="Comunidad">Comunidad</button><button data-tag="Tehuacán">Tehuacán</button><button data-tag="Tlaxcala">Tlaxcala</button></div>
+      <div class="vu-story-layout">
+        <div class="vu-card-grid">
+          <article class="vu-story-card" data-tag="Experiencias" data-date="2025-06-24">
+            <div class="vu-card-image"><img src="assets/vida-article-1.png" alt="Estudiantes conviviendo en un espacio universitario"><button class="vu-save" type="button" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div>
+            <div class="vu-card-meta"><span>Experiencias</span><span><img src="assets/clock.svg" alt="" width="14" height="14">6 min</span></div><h3>Encontrar tu lugar también es parte de la experiencia</h3><p>Clubes, talleres y actividades para conectar con personas que comparten tus intereses.</p><div class="vu-card-foot"><time>24 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+          </article>
+          <article class="vu-story-card" data-tag="Bienestar" data-date="2025-06-20">
+            <div class="vu-card-image"><img src="assets/article-2.png" alt="Estudiantes practicando una actividad de bienestar"><button class="vu-save" type="button" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div>
+            <div class="vu-card-meta"><span>Bienestar</span><span><img src="assets/clock.svg" alt="" width="14" height="14">4 min</span></div><h3>Pausar también es avanzar</h3><p>Estrategias sencillas para cuidar tu energía, manejar el estrés y estudiar con mayor claridad.</p><div class="vu-card-foot"><time>20 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+          </article>
+          <article class="vu-story-card" data-tag="Comunidad" data-date="2025-06-18">
+            <div class="vu-card-image"><img src="assets/event-congresos.jpg" alt="Platillo preparado en un taller de cocina"><button class="vu-save" type="button" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div>
+            <div class="vu-card-meta"><span>Comunidad</span><span><img src="assets/clock.svg" alt="" width="14" height="14">5 min</span></div><h3>La cocina como punto de encuentro</h3><p>Sabores, aprendizaje y colaboración: así se viven los talleres que reúnen a la comunidad UVP.</p><div class="vu-card-foot"><time>18 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+          </article>
+          <article class="vu-story-card" data-tag="Servicios" data-date="2025-06-14">
+            <div class="vu-card-image"><img src="assets/event-sable-dorado.jpg" alt="Comunidad UVP durante un evento universitario"><button class="vu-save" type="button" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div>
+            <div class="vu-card-meta"><span>Servicios</span><span><img src="assets/clock.svg" alt="" width="14" height="14">7 min</span></div><h3>Todo lo que puedes resolver desde tu campus</h3><p>Una ruta rápida por los servicios académicos, deportivos y de acompañamiento disponibles.</p><div class="vu-card-foot"><time>14 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+          </article>
+          <article class="vu-story-card" data-tag="Consejos" data-date="2025-06-11">
+            <div class="vu-card-image"><img src="assets/vida-article-5.png" alt="Agenda universitaria y materiales de estudio"><button class="vu-save" type="button" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div>
+            <div class="vu-card-meta"><span>Consejos</span><span><img src="assets/clock.svg" alt="" width="14" height="14">5 min</span></div><h3>Una agenda realista para semanas intensas</h3><p>Cómo priorizar entregas, exámenes y descanso sin convertir tu calendario en otra preocupación.</p><div class="vu-card-foot"><time>11 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+          </article>
+          <article class="vu-story-card" data-tag="Experiencias" data-date="2025-06-08">
+            <div class="vu-card-image"><img src="assets/vida-article-6.png" alt="Estudiantes participando en una actividad universitaria"><button class="vu-save" type="button" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div>
+            <div class="vu-card-meta"><span>Experiencias</span><span><img src="assets/clock.svg" alt="" width="14" height="14">8 min</span></div><h3>Voluntariado: aprender mientras transformas</h3><p>Proyectos donde tus habilidades encuentran una causa y generan impacto fuera del aula.</p><div class="vu-card-foot"><time>08 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+          </article>
+          <p class="vu-empty" role="status" hidden>No hay historias con esos filtros.</p>
+        </div>
+        <aside class="vu-ranking"><div class="vu-ranking-head"><div><span>El pulso del mes</span><h3>Las 5 más leídas</h3></div><b>JUN</b></div><ol>
+          <li><i>01</i><a>Guía esencial para iniciar tu vida universitaria</a><img src="assets/arrow-white.svg" alt="" width="16" height="16"></li>
+          <li><i>02</i><a>¿Dónde pedir apoyo cuando lo necesitas?</a><img src="assets/arrow-white.svg" alt="" width="16" height="16"></li>
+          <li><i>03</i><a>Siete lugares del campus que debes conocer</a><img src="assets/arrow-white.svg" alt="" width="16" height="16"></li>
+          <li><i>04</i><a>Organiza tu semestre sin perder el equilibrio</a><img src="assets/arrow-white.svg" alt="" width="16" height="16"></li>
+          <li><i>05</i><a>Clubes UVP: encuentra tu comunidad</a><img src="assets/arrow-white.svg" alt="" width="16" height="16"></li>
+        </ol><a class="vu-link yellow-link" href="#">Ver ranking completo <img src="assets/arrow.svg" alt="" width="20" height="20"></a></aside>
+      </div>
+    </section>
+
+    <section class="vu-guides">
+      <div class="vu-container">
+        <div class="vu-guide-heading"><div><span class="vu-kicker">Encuentros de nuestra comunidad</span><h2>Eventos que nos unen</h2></div><p>Conoce las experiencias que celebran la vida universitaria, el talento y el orgullo de pertenecer a la comunidad UVP.</p></div>
+        <div class="vu-guide-grid">
+          <article><div class="vu-guide-image"><img src="assets/event-mozcalti.jpg" alt="Ceremonia Mozcalti de bienvenida a estudiantes de nuevo ingreso"><span>01</span></div><div class="vu-guide-copy"><span>Integración</span><h3>Mozcalti</h3><div class="vu-event-details"><p>“Mozcalti” significa <em>renacer</em> y da nombre a la ceremonia con la que la UVP recibe a sus estudiantes de nuevo ingreso al inicio de cada ciclo escolar. El encuentro marca el comienzo de su etapa universitaria y busca acercarlos a la comunidad, sus valores y la vida en el campus.</p></div><a href="https://uvp.mx/uvpblog/dimos-la-bienvenida-a-la-nueva-generacion-a-traves-de-mozcalti-2025" target="_blank" rel="noopener noreferrer" aria-label="Fuente UVP sobre Mozcalti"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+          <article><div class="vu-guide-image"><img src="assets/event-temaktia.jpg" alt="Ceremonia Temaktia de cierre y reconocimiento a egresados"><span>02</span></div><div class="vu-guide-copy"><span>Comunidad y formación</span><h3>Temaktia</h3><div class="vu-event-details"><p>Conocida como “La Última Cátedra”, Temaktia es una ceremonia de cierre dedicada a quienes concluyen sus estudios. Se realiza en torno al egreso de cada generación y celebra el camino recorrido, reconoce el acompañamiento de la comunidad universitaria y despide a las y los nuevos egresados.</p></div><a href="https://uvp.mx/uvpblog/to-nantli-temaktia-diciembre-2021" target="_blank" rel="noopener noreferrer" aria-label="Fuente UVP sobre Temaktia"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+          <article><div class="vu-guide-image"><img src="assets/event-foro.jpg" alt="Participantes del Foro de Investigación UVP"><span>03</span></div><div class="vu-guide-copy"><span>Investigación e innovación</span><h3>Foro de investigación</h3><div class="vu-event-details"><p>De carácter anual, el Foro de Investigación es un espacio para presentar y compartir proyectos, métodos y hallazgos. Sus distintas áreas y perspectivas propician el diálogo académico y buscan impulsar conocimiento crítico, ético e interdisciplinario que contribuya a responder a los retos de la sociedad.</p></div><a href="https://www.uvp.mx/foro-investigacion" target="_blank" rel="noopener noreferrer" aria-label="Fuente UVP del Foro de investigación"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+          <article><div class="vu-guide-image"><img src="assets/event-tonantli.jpg" alt="Egresados reunidos en la ceremonia To Nantli"><span>04</span></div><div class="vu-guide-copy"><span>Egresados</span><h3>To Nantli</h3><div class="vu-event-details"><p>To Nantli significa “Nuestra Madre”, nombre que expresa el vínculo de la comunidad egresada con la UVP. Este encuentro se organiza en torno al egreso de cada generación y celebra el esfuerzo y los logros de sus integrantes, además de mantener viva la relación con la universidad y entre colegas.</p></div><a href="https://uvp.mx/uvpblog/to-nantli-temaktia-diciembre-2021" target="_blank" rel="noopener noreferrer" aria-label="Fuente UVP sobre To Nantli"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+          <article><div class="vu-guide-image"><img src="assets/event-congresos.jpg" alt="Estudiantes y ponentes en Congresos UVP"><span>05</span></div><div class="vu-guide-copy"><span>Desarrollo profesional</span><h3>Congresos</h3><div class="vu-event-details"><p>Los Congresos UVP son encuentros académicos que acercan a estudiantes a especialistas, conocimientos y experiencias de su campo profesional. Se realizan a lo largo del año según el calendario de cada área y complementan la formación en aula con conferencias, talleres y diálogo sobre los retos de cada disciplina.</p></div><a href="https://uvp.mx/uvpblog/congresos-uvp" target="_blank" rel="noopener noreferrer" aria-label="Fuente UVP sobre Congresos UVP"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+          <article><div class="vu-guide-image"><img src="assets/event-sable-dorado.jpg" alt="Deportistas Panteras reconocidos con el Sable Dorado UVP"><span>06</span></div><div class="vu-guide-copy"><span>Deporte</span><h3>Sable Dorado</h3><div class="vu-event-details"><p>El Sable Dorado es el galardón con el que la UVP distingue a deportistas Panteras por su desempeño. Se entrega en ceremonias por edición y reconoce no solo sus resultados, sino también el esfuerzo, la disciplina, la perseverancia, el liderazgo y el compromiso académico que sostienen su trayectoria.</p></div><a href="https://uvp.mx/uvpblog/cambio-de-piel-y-sable-dorado" target="_blank" rel="noopener noreferrer" aria-label="Fuente UVP sobre Sable Dorado"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="vu-newsletter vu-container" id="newsletter">
+      <div><span class="vu-kicker">Mantente al día</span><h2>La vida UVP, directo en tu correo</h2><p>Agenda, convocatorias y contenidos útiles seleccionados para nuestra comunidad.</p></div>
+      <form id="vu-subscribe"><label for="vu-email">Correo electrónico</label><div><input id="vu-email" type="email" placeholder="nombre@correo.com" required><button type="submit">Suscribirme</button></div><output aria-live="polite"></output></form>
+    </section>
+  </main>
+
+  <footer class="vu-footer">
+    <div class="vu-container vu-footer-main">
+      <div class="vu-footer-about"><img src="assets/uvp-logo-blanco.png" alt="Universidad del Valle de Puebla" width="199" height="55"><p>La información nos conecta. Las historias nos transforman.</p></div>
+      <nav><h2>Explora</h2><a href="index.html#actualidad">Últimas noticias</a><a href="index.html#podcasts">Podcast</a><a href="#newsletter">Boletín</a></nav>
+      <nav><h2>Universidad</h2><a href="https://uvp.mx">Oferta académica</a><a href="https://uvp.mx">Admisiones</a><a href="https://uvp.mx">Contacto</a></nav>
+    </div>
+    <div class="vu-container vu-footer-bottom"><span>© 2025 Universidad del Valle de Puebla</span><span>Aviso de privacidad · Accesibilidad</span></div>
+  </footer>
+
+  <aside class="vu-share" aria-label="Compartir"><small>Compartir</small><a href="https://www.tiktok.com/@uvp_oficial" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="assets/tiktok.svg" alt="" width="20" height="20"></a><a href="https://www.instagram.com/uvp_puebla/?hl=es" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="assets/instagram.svg" alt="" width="20" height="20"></a><a href="https://api.whatsapp.com/send?phone=5212211113248&amp;text=%C2%A1Quiero%20recibir%20m%C3%A1s%20informaci%C3%B3n%20de%20su%20oferta%20educativa%21%20He%20visto%20su%20p%C3%A1gina%20web" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><img src="assets/whatsapp-line.svg" alt="" width="20" height="20"></a></aside>
+  <script src="vida-universitaria.js"></script>
+</body>
+</html>

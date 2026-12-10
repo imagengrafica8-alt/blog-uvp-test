@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Revista UVP: historias que inspiran.">
+  <title>Revista UVP — Historias que inspiran</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar"><div class="header-inner"><span>Universidad del Valle de Puebla</span><nav><a href="#podcasts">Podcast UVP</a><a href="#newsletter">Boletín</a><a href="https://uvp.mx">Ir a uvp.mx</a></nav></div></div>
+    <div class="brand-row"><button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-navigation"><img src="assets/menu.svg" alt="" width="24" height="24"></button><a class="brand" href="#"><img src="assets/uvp-logo.png" alt="Universidad del Valle de Puebla"><span><b>REVISTA</b><small>HISTORIAS QUE INSPIRAN</small></span></a><button class="home-search-btn" type="button" aria-expanded="false" aria-controls="home-search"><img src="assets/search.svg" alt="" width="20" height="20"><span>Buscar</span></button></div>
+    <form class="home-search-form" id="home-search" hidden><label for="home-search-query">Buscar en Revista UVP</label><div><input id="home-search-query" type="search" placeholder="¿Qué estás buscando?"><button type="submit">Buscar</button></div></form>
+    <div class="nav-row"><nav class="header-inner" id="primary-navigation" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="vida-universitaria.html">Vida universitaria</a>
+      <div class="nav-item"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="submenu-academia">Academia <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15.0006L7.75732 10.758L9.17154 9.34375L12 12.1722L14.8284 9.34375L16.2426 10.758L12 15.0006Z"></path></svg></span></button><div class="submenu" id="submenu-academia"><a href="#actualidad">Escolar</a></div></div>
+      <a href="#actualidad">Cultura y comunidad</a>
+      <a href="#actualidad">Investigación</a>
+      <div class="nav-item"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="submenu-vinculacion">Vinculación <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15.0006L7.75732 10.758L9.17154 9.34375L12 12.1722L14.8284 9.34375L16.2426 10.758L12 15.0006Z"></path></svg></span></button><div class="submenu" id="submenu-vinculacion"><a href="#actualidad">Alianzas y convenios</a></div></div>
+      <div class="nav-item"><button class="nav-trigger" type="button" aria-expanded="false" aria-controls="submenu-orgullo">Orgullo UVP <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15.0006L7.75732 10.758L9.17154 9.34375L12 12.1722L14.8284 9.34375L16.2426 10.758L12 15.0006Z"></path></svg></span></button><div class="submenu" id="submenu-orgullo"><a href="#actualidad">Acreditaciones y certificaciones</a><a href="#actualidad">Egresados</a></div></div>
+      <a href="#voces">Voces invitadas</a>
+      <div class="nav-actions"><a class="pill" href="#podcasts"><span class="podcast-lottie" aria-hidden="true"></span> Podcasts y videos</a><a class="campus" href="#"><img src="assets/campus.svg" alt="" width="16" height="16"> Planteles y modalidades</a></div>
+    </nav></div>
+  </header>
+  <main>
+    <section class="hero wrap"><div class="hero-copy"><span class="eyebrow yellow-tag">Orgullo UVP</span><h1>45 años formando historias que transforman</h1><p>Celebramos el talento, la vocación y la energía de una comunidad que sigue mirando hacia el futuro.</p><a class="text-link yellow" href="#actualidad">Leer historia <img src="assets/arrow.svg" alt="" width="20" height="20"></a></div></section>
+    <section class="wrap news" id="actualidad">
+      <div class="section-head"><div><span class="eyebrow purple">Lo nuevo en UVP</span><h2>Actualidad universitaria</h2></div><button class="outline" id="advanced" type="button" aria-expanded="false" aria-controls="advanced-filters"><img src="assets/Filtros-avanzados.svg" alt="" width="20" height="20"> Filtros avanzados</button></div>
+      <form class="advanced-filters" id="advanced-filters" hidden>
+        <label>Mes
+          <select name="month">
+            <option value="">Todos los meses</option><option value="01">Enero</option><option value="02">Febrero</option><option value="03">Marzo</option><option value="04">Abril</option><option value="05">Mayo</option><option value="06">Junio</option><option value="07">Julio</option><option value="08">Agosto</option><option value="09">Septiembre</option><option value="10">Octubre</option><option value="11">Noviembre</option><option value="12">Diciembre</option>
+          </select>
+        </label>
+        <label>Año
+          <select name="year"><option value="">Todos los años</option><option value="2025">2025</option></select>
+        </label>
+        <label>Etiqueta
+          <select name="tag"><option value="">Todas las etiquetas</option><option>Vida universitaria</option><option>Academia</option><option>Cultura y comunidad</option><option>Investigación</option><option>Vinculación</option><option>Orgullo UVP</option><option>Voces invitadas</option><option>Tehuacán</option><option>Tlaxcala</option></select>
+        </label>
+        <div class="advanced-actions"><button type="submit">Aplicar filtros</button><button type="reset">Limpiar</button></div>
+      </form>
+      <div class="filters" role="group" aria-label="Filtrar por categoría"><button class="active">Todas</button><button>Vida universitaria</button><button>Academia</button><button>Cultura y comunidad</button><button>Investigación</button><button>Vinculación</button><button>Orgullo UVP</button><button>Voces invitadas</button><button>Tehuacán</button><button>Tlaxcala</button></div>
+      <div class="news-layout"><div class="cards">
+        <article class="article-card" data-category="Academia" data-date="2025-06-18"><div class="article-image"><img src="assets/article-1.png" alt="Estudiantes colaborando en la biblioteca"><button class="save" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div><div class="meta"><span>Academia e investigación</span><span><img src="assets/clock.svg" alt="" width="14" height="14"> 6 min</span></div><h3>Talento UVP que transforma ideas en soluciones</h3><p>Proyectos de estudiantes que conectan investigación, tecnología y compromiso social.</p><div class="card-foot"><time>18 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+        <article class="article-card" data-category="Vida universitaria" data-date="2025-06-16"><div class="article-image"><img src="assets/article-2.png" alt="Estudiantes compartiendo en el campus"><button class="save" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div><div class="meta"><span>Vida universitaria</span><span><img src="assets/clock.svg" alt="" width="14" height="14"> 4 min</span></div><h3>Cinco hábitos para vivir mejor tu etapa universitaria</h3><p>Organización, bienestar y comunidad para encontrar tu propio ritmo dentro y fuera del aula.</p><div class="card-foot"><time>16 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+        <article class="article-card" data-category="Cultura y comunidad" data-date="2025-06-12"><div class="article-image"><img src="assets/article-3.png" alt="Comunidad reunida alrededor de una mesa"><button class="save" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div><div class="meta"><span>Cultura y comunidad</span><span><img src="assets/clock.svg" alt="" width="14" height="14"> 5 min</span></div><h3>Sabores que cuentan nuestra historia</h3><p>La cocina como un espacio para conservar la tradición y experimentar con nuevas ideas.</p><div class="card-foot"><time>12 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+        <article class="article-card" data-category="Orgullo UVP" data-date="2025-06-10"><div class="article-image"><img src="assets/article-4.png" alt="Integrante de la comunidad UVP"><button class="save" aria-label="Guardar artículo"><img src="assets/bookmark.svg" alt="" width="18" height="18"></button></div><div class="meta"><span>Orgullo UVP</span><span><img src="assets/clock.svg" alt="" width="14" height="14"> 7 min</span></div><h3>Una comunidad que deja huella</h3><p>Conoce las historias de quienes llevan el espíritu Pantera más allá del campus.</p><div class="card-foot"><time>10 JUN 2025</time><a href="#" aria-label="Leer artículo"><img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></article>
+        <p class="filter-empty" role="status" hidden>No encontramos artículos con esos filtros. Prueba otra combinación.</p>
+      </div><aside class="ranking"><div class="ranking-head"><div><span class="eyebrow">El pulso del mes</span><h3>Las 5 más leídas</h3></div><b>JUN</b></div><ol><li><i>01</i><a>Guía esencial para iniciar tu vida universitaria</a><span><img src="assets/arrow-white.svg" alt="" width="16" height="16"></span></li><li><i>02</i><a>UVP fortalece sus alianzas internacionales</a><span><img src="assets/arrow-white.svg" alt="" width="16" height="16"></span></li><li><i>03</i><a>¿Cómo elegir una carrera con propósito?</a><span><img src="assets/arrow-white.svg" alt="" width="16" height="16"></span></li><li><i>04</i><a>Panteras avanzan a la final nacional</a><span><img src="assets/arrow-white.svg" alt="" width="16" height="16"></span></li><li><i>05</i><a>La ciencia también se comunica</a><span><img src="assets/arrow-white.svg" alt="" width="16" height="16"></span></li></ol><a class="text-link yellow" href="#">Ver ranking completo <img src="assets/arrow.svg" alt="" width="20" height="20"></a></aside></div>
+    </section>
+    <section class="events"><div class="wrap event-layout"><div class="event-intro"><span class="eyebrow yellow">Vida universitaria</span><h2>Lo próximo<br>en UVP</h2><p>Encuentros, talleres y actividades para aprender, conectar y participar.</p><a class="text-link yellow" href="#">Consultar todos los eventos <img src="assets/arrow.svg" alt="" width="20" height="20"></a></div><div class="event-list">
+      <article><time><b>28</b><small>JUN</small></time><div><span>PRÓXIMO</span><h3>Encuentro de clubes y colectivos UVP</h3><p><img src="assets/location.svg" alt="" width="15" height="15"> Puebla · Patio central <span>·</span> <img src="assets/time.svg" alt="" width="15" height="15"> 11:00 h</p></div><a class="event-arrow" aria-label="Consultar evento"><img src="assets/event-arrow.svg" alt="" width="20" height="20"></a></article>
+      <article><time><b>03</b><small>JUL</small></time><div><span>REGISTRO ABIERTO</span><h3>Taller: herramientas para investigar mejor</h3><p><img src="assets/location.svg" alt="" width="15" height="15"> Tlaxcala · Biblioteca <span>·</span> <img src="assets/time.svg" alt="" width="15" height="15"> 16:00 h</p></div><a class="event-arrow" aria-label="Consultar evento"><img src="assets/event-arrow.svg" alt="" width="20" height="20"></a></article>
+      <article><time><b>09</b><small>JUL</small></time><div><span>EN LÍNEA</span><h3>Conversatorio de innovación regional</h3><p><img src="assets/location.svg" alt="" width="15" height="15"> UVP Online · Hora CDMX <span>·</span> <img src="assets/time.svg" alt="" width="15" height="15"> 18:30 h</p></div><a class="event-arrow" aria-label="Consultar evento"><img src="assets/event-arrow.svg" alt="" width="20" height="20"></a></article>
+    </div></div></section>
+    <section class="wrap podcasts" id="podcasts"><div class="section-head"><div><span class="eyebrow purple">Para ver y escuchar</span><h2>Podcasts y videos</h2></div><a class="text-link purple" href="#">Ver todos los episodios <img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div>
+      <div class="filters podcast-filters"><button class="active">Todos</button><button>CANACINTRA</button><button>NEURONAUTAS</button><button>SINTONÍA UVP</button><button>MIYANA</button></div>
+      <div class="podcast-layout"><article class="featured-podcast"><div class="podcast-image"><img src="assets/podcast.png" alt="Conversación en un episodio de podcast"><button aria-label="Reproducir episodio"><img src="assets/play.svg" alt="" width="29" height="29"></button><small>EPISODIO DESTACADO</small></div><div class="podcast-copy"><span>NEURONAUTAS · Con Dra. Laura Medina</span><h3>La ciencia de aprender mejor</h3><p>Conversamos sobre memoria, atención y hábitos que ayudan a convertir el estudio en aprendizaje duradero.</p><a class="text-link yellow">Ver episodio <img src="assets/arrow.svg" alt="" width="20" height="20"></a></div></article><div class="episode-list"><span class="eyebrow purple">Últimos episodios</span><article><i><img src="assets/play-small.svg" alt="" width="16" height="16"></i><div><small>NEURONAUTAS · 20 JUN</small><b>¿Cómo aprende nuestro cerebro?</b></div><time>32:18</time></article><article><i><img src="assets/play-small.svg" alt="" width="16" height="16"></i><div><small>CANACINTRA · 12 JUN</small><b>Talento joven y futuro industrial</b></div><time>41:05</time></article><article><i><img src="assets/play-small.svg" alt="" width="16" height="16"></i><div><small>MIYANA · 05 JUN</small><b>Ciudades, diseño y comunidad</b></div><time>27:44</time></article></div></div>
+    </section>
+    <section class="wrap voices" id="voces"><div class="voice-image"><img src="assets/guest.png" alt="Auditorio universitario durante una conferencia"><small>VOCES / 01</small></div><div class="voice-copy"><span class="eyebrow purple">Voces invitadas</span><h2>Ideas expertas para mirar más lejos</h2><blockquote>“La innovación comienza cuando entendemos el problema desde la experiencia de las personas.”</blockquote><b>Dra. Elena Fuentes</b><small>Especialista en innovación social y políticas públicas</small><a class="text-link purple">Leer colaboración <img src="assets/arrow-small.svg" alt="" width="20" height="20"></a></div></section>
+    <section class="wrap newsletter" id="newsletter"><div><span class="eyebrow purple">Mantente al día</span><h2>Historias UVP, directo en tu correo</h2><p>Una selección mensual de noticias, convocatorias y voces de nuestra comunidad.</p></div><form id="subscribe"><label for="email">Correo electrónico</label><div><input type="email" id="email" placeholder="nombre@correo.com" required><button>Suscribirme</button></div><output aria-live="polite"></output></form></section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-main wrap">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#" aria-label="Revista UVP, inicio">
+          <img src="assets/uvp-logo-blanco.png" alt="Universidad del Valle de Puebla">
+          <span><b>REVISTA</b><small>HISTORIAS QUE INSPIRAN</small></span>
+        </a>
+        <p>Un espacio para descubrir las ideas, las personas y las historias que dan vida a nuestra comunidad universitaria.</p>
+        <div class="footer-social" aria-label="Redes sociales">
+          <a href="https://www.tiktok.com/@uvp_oficial" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="assets/tiktok.svg" alt="" width="20" height="20"></a>
+          <a href="https://www.instagram.com/uvp_puebla/?hl=es" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/instagram.svg" alt="" width="20" height="20"></a>
+          <a href="https://api.whatsapp.com/send?phone=5212211113248&amp;text=%C2%A1Quiero%20recibir%20m%C3%A1s%20informaci%C3%B3n%20de%20su%20oferta%20educativa%21%20He%20visto%20su%20p%C3%A1gina%20web" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="assets/whatsapp-line.svg" alt="" width="20" height="20"></a>
+        </div>
+      </div>
+      <nav class="footer-column" aria-label="Explora la revista">
+        <h2>Explora</h2>
+        <a href="#actualidad">Actualidad universitaria</a>
+        <a href="#podcasts">Podcasts y videos</a>
+        <a href="#voces">Voces invitadas</a>
+        <a href="#newsletter">Boletín UVP</a>
+      </nav>
+      <nav class="footer-column" aria-label="Categorías">
+        <h2>Categorías</h2>
+        <a href="vida-universitaria.html">Vida universitaria</a>
+        <a href="#actualidad">Academia e investigación</a>
+        <a href="#actualidad">Cultura y comunidad</a>
+        <a href="#actualidad">Orgullo UVP</a>
+      </nav>
+      <div class="footer-contact">
+        <h2>¿Hablamos?</h2>
+        <p>Conoce más sobre la Universidad del Valle de Puebla.</p>
+        <a class="footer-contact-link" href="https://uvp.mx" target="_blank" rel="noopener noreferrer">Visita uvp.mx <img src="assets/arrow.svg" alt="" width="20" height="20"></a>
+        <a class="footer-contact-link" href="https://api.whatsapp.com/send?phone=5212211113248&amp;text=%C2%A1Quiero%20recibir%20m%C3%A1s%20informaci%C3%B3n%20de%20su%20oferta%20educativa%21%20He%20visto%20su%20p%C3%A1gina%20web" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <img src="assets/arrow.svg" alt="" width="20" height="20"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap footer-bottom-inner">
+        <span>© <span id="copyright-year">2025</span> Universidad del Valle de Puebla. Todos los derechos reservados.</span>
+        <div><a href="https://uvp.mx/aviso-de-privacidad" target="_blank" rel="noopener noreferrer">Aviso de privacidad</a><a href="https://uvp.mx" target="_blank" rel="noopener noreferrer">Sitio institucional</a></div>
+        <a class="back-to-top" href="#" aria-label="Volver al inicio">↑ <span>Volver arriba</span></a>
+      </div>
+    </div>
+  </footer>
+  <aside class="share"><small>COMPARTIR</small><a href="https://www.tiktok.com/@uvp_oficial" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="assets/tiktok.svg" alt="" width="20" height="20"></a><a href="https://www.instagram.com/uvp_puebla/?hl=es" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="assets/instagram.svg" alt="" width="20" height="20"></a><a class="whatsapp" href="https://api.whatsapp.com/send?phone=5212211113248&amp;text=%C2%A1Quiero%20recibir%20m%C3%A1s%20informaci%C3%B3n%20de%20su%20oferta%20educativa%21%20He%20visto%20su%20p%C3%A1gina%20web" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><img src="assets/whatsapp-line.svg" alt="" width="20" height="20"></a></aside>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

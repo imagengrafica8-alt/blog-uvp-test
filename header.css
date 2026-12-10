@@ -1,0 +1,70 @@
+.site-header{position:sticky;top:0;z-index:30;background:#fff}
+.site-header .topbar{height:32px;background:var(--plum,#241025);color:#ffffffb8;font-size:11px;letter-spacing:.4px}
+.site-header .header-inner,.site-header .brand-row{width:min(1280px,100%);margin-inline:auto;padding-inline:32px}
+.site-header .topbar .header-inner{height:100%;display:flex;align-items:center;justify-content:space-between}
+.site-header .topbar nav{display:flex;gap:24px}
+.site-header .brand-row{height:100px;display:flex;align-items:center;gap:26px}
+.site-header .menu{display:none;border:0;background:none;font-size:20px;color:var(--purple,#82217e)}
+.site-header .brand{display:flex;align-items:center;gap:22px}
+.site-header .brand>img{display:block;width:199px;height:55px;object-fit:contain}
+.site-header .brand span{display:grid;padding-left:22px;border-left:1px solid var(--line,#e8e2e7)}
+.site-header .brand b{font:700 21px "Source Serif 4",Georgia,serif;letter-spacing:3px;color:var(--purple,#82217e)}
+.site-header .brand small{font-size:10px;letter-spacing:.7px;color:var(--muted,#716b72)}
+.site-header .home-search-btn{margin-left:auto;display:flex;align-items:center;gap:9px;padding:13px 18px;border:0;background:var(--purple,#82217e);color:#fff;font-size:12px;font-weight:700;text-transform:uppercase}
+.site-header .home-search-btn img{display:block;width:20px;height:20px}
+.site-header .home-search-form{position:absolute;top:100%;right:max(calc((100% - 1216px)/2),32px);z-index:25;display:flex;align-items:center;gap:10px;padding:16px;background:#fff;box-shadow:0 8px 24px #24102525}
+.site-header .home-search-form[hidden]{display:none}
+.site-header .home-search-form label{font-size:10px;font-weight:800}
+.site-header .home-search-form>div{display:flex;gap:10px}
+.site-header .home-search-form input{height:40px;min-width:230px;border:1px solid var(--line,#e8e2e7);padding:0 12px;font-size:12px}
+.site-header .home-search-form button{height:40px;border:0;padding:0 16px;background:var(--purple,#82217e);color:#fff;font-size:11px;font-weight:800}
+.site-header .nav-row{border-block:1px solid var(--line,#e8e2e7);padding-block:5px}
+.site-header .nav-row nav{height:50px;display:flex;align-items:center;gap:25px;white-space:nowrap;font-size:11px;font-weight:700}
+.site-header .nav-item{position:relative;display:flex;align-items:center;height:100%}
+.site-header .nav-trigger{display:flex;align-items:center;gap:4px;padding:10px 0;border:0;background:transparent;color:inherit;font:700 11px Manrope,Arial,sans-serif;white-space:nowrap}
+.site-header .nav-trigger span{display:inline-flex;align-items:center;line-height:1;color:var(--purple,#82217e)}
+.site-header .nav-trigger span svg{display:block;width:20px;height:20px}
+.site-header .submenu{position:absolute;top:calc(100% + 1px);left:-14px;z-index:20;display:none;min-width:205px;padding:8px;background:#fff;border:1px solid var(--line,#e8e2e7);box-shadow:0 10px 25px #2410251c;white-space:normal}
+.site-header .nav-item.is-open .submenu{display:flex;flex-direction:column}
+.site-header .submenu a{padding:11px 12px;font-size:11px;font-weight:600;line-height:1.4}
+.site-header .nav-actions{margin-left:auto;display:flex;align-items:center;gap:12px;flex:none;border-left:1px solid var(--line,#e8e2e7);padding-left:16px}
+.site-header .pill{display:inline-flex;align-items:center;gap:8px;border-radius:20px;background:#f2dff0;padding:7px 12px;color:var(--purple,#82217e);box-shadow:0 3px 4px #82217e29}
+.site-header .pill .podcast-lottie{display:block;width:18px;height:18px}
+.site-header .pill .podcast-lottie svg{width:100%!important;height:100%!important}
+.site-header .pill .podcast-lottie img{display:block;width:18px;height:18px;object-fit:contain}
+.site-header .campus{display:inline-flex;align-items:center;gap:6px;color:var(--purple,#82217e)}
+.site-header .campus img{display:block;width:16px;height:16px}
+.site-header .topic-nav{padding:0}
+.site-header .topic-nav .header-inner{height:50px;min-height:50px;gap:27px;overflow:hidden;padding-inline:32px}
+.site-header .topic-nav strong{flex:none;color:var(--purple,#82217e);font-size:10px;letter-spacing:1.6px;text-transform:uppercase}
+.site-header .topic-nav a{position:relative;flex:none;color:var(--ink,#201c22);font-size:11px;font-weight:700}
+.site-header .topic-nav a.current{color:var(--purple,#82217e)}
+.site-header .topic-nav a.current::after{content:"";position:absolute;right:0;bottom:-17px;left:0;height:3px;background:var(--yellow,#fed900)}
+@media(min-width:761px) and (max-width:1250px){
+  .site-header .nav-row nav{height:auto;min-height:50px;flex-wrap:wrap;row-gap:6px;overflow:visible}
+  .site-header .nav-row .nav-actions{flex:0 0 100%;justify-content:flex-end;margin-left:0;padding:8px 0 0;border-left:0;border-top:1px solid var(--line,#e8e2e7)}
+}
+@media(min-width:890px) and (max-width:1256px){
+  .site-header .nav-row nav{height:50px;min-height:50px;flex-wrap:nowrap;gap:clamp(7px,1vw,14px);overflow:visible}
+  .site-header .nav-row .nav-actions{flex:0 0 auto;margin-left:auto;padding:0 0 0 10px;border-top:0;border-left:1px solid var(--line,#e8e2e7);gap:7px}
+  .site-header .nav-actions .pill,.site-header .nav-actions .campus{display:inline-flex;align-items:center;justify-content:center;gap:0;min-width:36px;min-height:36px;padding:8px;font-size:0;line-height:0}
+  .site-header .nav-actions .campus{display:inline-flex}
+  .site-header .nav-actions .podcast-lottie{margin:0}
+  .site-header .nav-actions .campus img{width:18px;height:18px}
+}
+@media(min-width:761px) and (max-width:889px){
+  .site-header .menu{display:block}
+  .site-header .nav-row{display:none;padding:0}
+  .site-header .nav-row.is-open{position:fixed;top:108px;right:0;bottom:0;left:0;z-index:30;display:block;overflow-y:auto;background:#fff;box-shadow:0 12px 24px #24102520}
+  .site-header .nav-row.is-open nav{height:auto;max-height:none;min-height:100%;overflow:visible;align-items:stretch;flex-direction:column;gap:0;padding:8px 18px 14px;white-space:normal}
+  .site-header .nav-row nav>a,.site-header .nav-trigger{min-height:44px;display:flex;align-items:center;border-bottom:1px solid var(--line,#e8e2e7);font-size:12px}
+  .site-header .nav-item{height:auto;display:block}
+  .site-header .nav-trigger{width:100%;justify-content:space-between}
+  .site-header .submenu{position:static;box-shadow:none;border:0;border-bottom:1px solid var(--line,#e8e2e7);padding:0 0 6px 12px;min-width:0}
+  .site-header .nav-item.is-open .submenu{display:flex}
+  .site-header .nav-actions{margin:10px 0 0;padding:10px 0 0;border-left:0;border-top:1px solid var(--line,#e8e2e7);flex-wrap:wrap}
+  .site-header .nav-actions .campus{display:inline-flex}
+  .site-header .nav-actions .pill,.site-header .nav-actions .campus{min-height:38px}
+}
+@media(max-width:1050px){.site-header .nav-row nav{gap:14px;overflow:visible}.site-header .nav-actions{gap:8px;padding-left:10px}.site-header .nav-trigger{font-size:10px}.site-header .submenu{left:-10px}}
+@media(max-width:760px){.site-header .header-inner,.site-header .brand-row{padding-inline:18px}.site-header .topbar .header-inner>span{font-size:10px}.site-header .topbar nav{gap:10px;font-size:10px}.site-header .brand-row{height:76px;gap:12px}.site-header .brand>img{width:150px;height:44px}.site-header .brand{gap:12px}.site-header .brand span{padding-left:12px}.site-header .brand b{font-size:17px}.site-header .menu{display:block}.site-header .home-search-btn{padding:9px}.site-header .home-search-btn span{display:none}.site-header .home-search-form{position:fixed;top:108px;left:12px;right:12px;flex-wrap:wrap}.site-header .home-search-form>div{flex:1 1 100%}.site-header .home-search-form input{flex:1;min-width:120px}.site-header .nav-row{display:none;padding:0}.site-header .nav-row.is-open{position:fixed;top:108px;right:0;bottom:0;left:0;z-index:30;display:block;overflow-y:auto;background:#fff;box-shadow:0 12px 24px #24102520}.site-header .nav-row.is-open nav{height:auto;max-height:none;min-height:100%;overflow:visible;align-items:stretch;flex-direction:column;gap:0;padding:8px 18px 14px;white-space:normal}.site-header .nav-row nav>a,.site-header .nav-trigger{min-height:44px;display:flex;align-items:center;border-bottom:1px solid var(--line,#e8e2e7);font-size:12px}.site-header .nav-item{height:auto;display:block}.site-header .nav-trigger{width:100%;justify-content:space-between}.site-header .submenu{position:static;box-shadow:none;border:0;border-bottom:1px solid var(--line,#e8e2e7);padding:0 0 6px 12px;min-width:0}.site-header .nav-item.is-open .submenu{display:flex}.site-header .nav-actions{margin:10px 0 0;padding:10px 0 0;border-left:0;border-top:1px solid var(--line,#e8e2e7);flex-wrap:wrap}.site-header .campus{display:inline-flex}.site-header .nav-actions .pill,.site-header .nav-actions .campus{min-height:38px}}
