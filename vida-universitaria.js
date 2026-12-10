@@ -114,9 +114,23 @@ document.addEventListener("keydown", (event) => {
 });
 
 document.querySelectorAll(".nav-trigger").forEach((trigger) => {
+  const item = trigger.closest(".nav-item");
+  item.addEventListener("pointerenter", (event) => {
+    if (event.pointerType === "mouse") {
+      item.classList.add("is-open");
+      trigger.setAttribute("aria-expanded", "true");
+    }
+  });
+  item.addEventListener("pointerleave", (event) => {
+    if (event.pointerType === "mouse") {
+      item.classList.remove("is-open");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+  });
   trigger.addEventListener("click", () => {
-    const item = trigger.closest(".nav-item");
-    const isOpen = item.classList.toggle("is-open");
+    const isDesktopHover = window.matchMedia("(hover: hover) and (min-width: 761px)").matches;
+    const isOpen = isDesktopHover ? true : item.classList.toggle("is-open");
+    item.classList.toggle("is-open", isOpen);
     trigger.setAttribute("aria-expanded", String(isOpen));
   });
 });

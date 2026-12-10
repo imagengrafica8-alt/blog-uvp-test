@@ -8,6 +8,13 @@ const yearFilter = advancedForm.elements.year;
 const tagFilter = advancedForm.elements.tag;
 let activeCategory = "";
 
+document.querySelector(".cards")?.addEventListener("click", (event) => {
+  const card = event.target.closest(".article-card");
+  if (card && !event.target.closest("button, a")) {
+    window.location.href = "articulo.html";
+  }
+});
+
 const years = [...new Set([...articles].map((article) => article.dataset.date.slice(0, 4)))].sort().reverse();
 years.forEach((year) => {
   yearFilter.add(new Option(year, year));
@@ -170,9 +177,23 @@ document.addEventListener("click", (event) => {
 });
 
 document.querySelectorAll(".nav-trigger").forEach((trigger) => {
+  const item = trigger.closest(".nav-item");
+  item.addEventListener("pointerenter", (event) => {
+    if (event.pointerType === "mouse") {
+      item.classList.add("is-open");
+      trigger.setAttribute("aria-expanded", "true");
+    }
+  });
+  item.addEventListener("pointerleave", (event) => {
+    if (event.pointerType === "mouse") {
+      item.classList.remove("is-open");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+  });
   trigger.addEventListener("click", () => {
-    const item = trigger.closest(".nav-item");
-    const isOpen = item.classList.toggle("is-open");
+    const isDesktopHover = window.matchMedia("(hover: hover) and (min-width: 761px)").matches;
+    const isOpen = isDesktopHover ? true : item.classList.toggle("is-open");
+    item.classList.toggle("is-open", isOpen);
     trigger.setAttribute("aria-expanded", String(isOpen));
     document.querySelectorAll(".nav-item").forEach((otherItem) => {
       if (otherItem !== item) {

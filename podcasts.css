@@ -1,0 +1,42 @@
+.podcasts-home-link{margin-left:auto;color:var(--purple);font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+.podcasts-home-link span{margin-left:8px;font-size:18px}
+.podcasts-hero{background:var(--plum);color:#fff}
+.podcasts-hero-inner{display:grid;gap:38px;padding-block:38px 54px}
+.podcasts-breadcrumb{display:inline-block;margin-bottom:42px;color:#ffffffa8;font-size:11px;font-weight:700}
+.podcasts-breadcrumb span{padding-inline:8px;color:var(--yellow)}
+.podcasts-hero h1{margin:16px 0 0;font:400 clamp(54px,9vw,104px)/.94 "Source Serif 4",serif;letter-spacing:-.045em}
+.podcasts-hero h1 span{color:var(--yellow)}
+.podcasts-hero-copy{max-width:390px;align-self:end}
+.podcasts-chapter{display:block;border-bottom:1px solid #ffffff36;padding-bottom:18px;color:#ffffff91;font-size:10px;font-weight:800;letter-spacing:1.5px}
+.podcasts-hero-copy p{margin:20px 0 26px;color:#ffffffc4;font-size:14px;line-height:1.8}
+.podcast-catalog{padding-block:64px 90px;scroll-margin-top:190px}
+.podcast-catalog-heading{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 30px;border-bottom:1px solid var(--line);padding-bottom:25px}
+.podcast-catalog-heading h2{margin:10px 0 0;font:400 clamp(36px,4.5vw,52px)/1.05 "Source Serif 4",serif;letter-spacing:-1.5px}
+.podcast-catalog-heading>p{max-width:420px;margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.podcast-catalog-filters{padding:22px 0}
+.podcast-catalog-status{display:flex;justify-content:space-between;gap:14px;padding-bottom:14px;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.podcast-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.podcast-card{min-width:0;border:1px solid var(--line);background:#fff;transition:border-color .18s ease,transform .18s ease}
+.podcast-card:hover{border-color:#82217e70;transform:translateY(-2px)}
+.podcast-card-cover{position:relative;height:170px;overflow:hidden;background:var(--plum)}
+.podcast-card-cover::after{position:absolute;inset:0;content:"";background:linear-gradient(90deg,#241025b8,transparent 75%)}
+.podcast-card-cover img{width:100%;height:100%;object-fit:cover;opacity:.74}
+.podcast-card-cover>span{position:absolute;z-index:1;top:14px;left:14px;background:var(--yellow);padding:7px 9px;color:var(--plum);font-size:9px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
+.podcast-card-content{display:flex;min-height:232px;flex-direction:column;padding:18px}
+.podcast-card-program{color:var(--purple);font-size:10px;font-weight:800;letter-spacing:.8px}
+.podcast-card h3{margin:9px 0;font:400 24px/1.12 "Source Serif 4",serif}
+.podcast-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.podcast-card-meta{margin-top:auto;padding-top:17px;color:var(--muted);font-size:10px;line-height:1.5}
+.podcast-sample-label{margin-top:11px;color:var(--purple);font-size:9px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+.podcast-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:28px}
+.podcast-pagination[hidden]{display:none}
+.podcast-pagination button{min-height:44px;border:1px solid var(--line);background:#fff;color:var(--purple);padding:0 14px;font-size:12px;font-weight:800}
+.podcast-pagination button:not(:disabled):hover,.podcast-pagination button:not(:disabled):focus-visible{background:var(--purple);color:white}
+.podcast-pagination button:disabled{color:#8c858c;cursor:not-allowed}
+.podcast-pagination>span{color:var(--muted);font-size:11px;font-weight:700;text-align:center}
+.podcasts-closing{background:var(--purple);color:#fff;padding-block:64px}
+.podcasts-closing h2{margin:12px 0;font:400 clamp(36px,5vw,58px)/1 "Source Serif 4",serif;letter-spacing:-1.3px}
+.podcasts-closing p{margin-bottom:24px;color:#ffffffc4;font-size:13px;line-height:1.7}
+@media(min-width:700px){.podcasts-hero-inner{grid-template-columns:1fr 340px;gap:60px;padding-block:48px 72px}}
+@media(max-width:430px){.podcasts-home-link{font-size:0}.podcasts-home-link span{font-size:20px}.podcast-catalog{padding-block:50px 65px}.podcast-card-content{min-height:0}.podcast-catalog-status{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.podcast-card{transition:none}}
